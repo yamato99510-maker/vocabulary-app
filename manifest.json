@@ -1,0 +1,8 @@
+{
+  "name": "単語帳",
+  "short_name": "単語帳",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#2563eb"
+}
